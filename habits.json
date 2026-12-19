@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Exercise",
+        "completed_dates": []
+    },
+    {
+        "name": "Exercise reading drinking water",
+        "completed_dates": []
+    },
+    {
+        "name": "excerise reading listening music",
+        "completed_dates": []
+    },
+    {
+        "name": "reading writing listening music",
+        "completed_dates": []
+    },
+    {
+        "name": "excerise reading writing",
+        "completed_dates": []
+    },
+    {
+        "name": "reading writing",
+        "completed_dates": []
+    }
+]
